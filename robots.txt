@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ibrahim3422.github.io/keenbyte/sitemap.xml
